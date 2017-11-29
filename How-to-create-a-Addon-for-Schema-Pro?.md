@@ -1,6 +1,3 @@
-```
-Example Addon: https://github.com/brainstormforce/wp-schema-pro-addon
-```
 **Schema Pro** is a fully extendable project. Schema Pro plugin providing multiple filters using those you can add new Schema type as well as you can extend existing fields or current schema type.
 
 **Schema Pro Addon**, is a sample plugin which used to add _Organization_ schema using **_wp_schema_pro_schema_meta_fields_**. Important notes to remember while creating a new Schema Pro Addon.
